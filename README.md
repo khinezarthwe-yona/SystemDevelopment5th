@@ -37,15 +37,15 @@ from src.calculator.calculator import Calculator
 calc = Calculator()
 
 # Basic operations
-result = calc.add(5, 3)         # 8
-result = calc.subtract(10, 3)   # 7
-result = calc.multiply(4, 5)    # 20
-result = calc.divide(10, 2)     # 5.0
+result = calc.add(5, 3)  # 8
+result = calc.subtract(10, 3)  # 7
+result = calc.multiply(4, 5)  # 20
+result = calc.divide(10, 2)  # 5.0
 
 # Advanced operations
-result = calc.power(2, 3)       # 8
-result = calc.square_root(16)   # 4.0
-result = calc.modulo(10, 3)     # 1
+result = calc.power(2, 3)  # 8
+result = calc.square_root(16)  # 4.0
+result = calc.modulo(10, 3)  # 1
 ```
 
 
